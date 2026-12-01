@@ -23,7 +23,8 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency 'oauth2'
   spec.add_dependency 'omniauth_openid_connect'
-  spec.add_dependency 'omniauth-rails_csrf_protection'
+  # 2.0+ avoids the ActiveSupport::Configurable deprecation on Rails 8.1
+  spec.add_dependency 'omniauth-rails_csrf_protection', '>= 2.0'
   spec.add_dependency 'rails', '>= 7.2', '< 9.0'
 
   spec.add_development_dependency 'appraisal'

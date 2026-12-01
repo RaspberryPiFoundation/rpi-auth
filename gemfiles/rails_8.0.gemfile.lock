@@ -3,7 +3,7 @@ PATH
   specs:
     rpi_auth (4.5.0)
       oauth2
-      omniauth-rails_csrf_protection
+      omniauth-rails_csrf_protection (>= 2.0)
       omniauth_openid_connect
       rails (>= 7.2, < 9.0)
 
